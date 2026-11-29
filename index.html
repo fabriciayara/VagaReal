@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VagaReal — Case de UX/UI | Yara Fabricia</title>
+<meta name="description" content="Estudo de caso conceitual de UX/UI: VagaReal, um app de vagas com selo de vaga verificada e linha do tempo da candidatura. Por Yara Fabricia.">
+<meta property="og:title" content="VagaReal — Case de UX/UI">
+<meta property="og:description" content="Confiança e transparência na busca de emprego: selo de vaga verificada e linha do tempo da candidatura.">
+<meta property="og:image" content="img/hifi-t3-candidaturas.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap nav-row">
+    <a href="https://portfolioyarauxuidesign.vercel.app">&larr; Portfólio</a>
+    <span class="nav-brand">VagaReal</span>
+    <div class="nav-links">
+      <a href="#pesquisa">Pesquisa</a>
+      <a href="#solucao">Solução</a>
+      <a href="#telas">Telas</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Estudo de caso · UX/UI Design</div>
+    <h1>Vaga<span>Real</span></h1>
+    <p class="hero-lede">Um app de vagas em que dá para confiar: só vagas e recrutadores verificados, e uma linha do tempo que mostra em que fase está cada candidatura.</p>
+    <dl class="meta">
+      <div><dt>Papel</dt><dd>Pesquisa, UX e UI (projeto individual)</dd></div>
+      <div><dt>Período</dt><dd>Nov 2026</dd></div>
+      <div><dt>Ferramentas</dt><dd>Figma, FigJam</dd></div>
+      <div><dt>Plataforma</dt><dd>App mobile (360 × 800)</dd></div>
+    </dl>
+    <div class="btns">
+      <a class="btn btn-primary" href="https://www.figma.com/proto/gYDQTcBp2VD2H4bOFOrP43/VagaRealWireframe?node-id=27-499&amp;page-id=17%3A481&amp;starting-point-node-id=27%3A499&amp;scaling=scale-down" target="_blank" rel="noopener">Abrir o protótipo</a>
+      <a class="btn btn-ghost" href="#telas">Ver as telas</a>
+    </div>
+    <div class="note" role="note">
+      <span aria-hidden="true">⚠️</span>
+      <div><strong>Projeto conceitual.</strong> Não fiz entrevistas nem testes com pessoas reais. A pesquisa usa dados secundários: 50 avaliações públicas de apps de emprego, análise de concorrentes, avaliação heurística e uma proto-persona. As decisões são hipóteses a validar.</div>
+    </div>
+    <nav class="toc" aria-label="Seções do case">
+      <a href="#contexto">Contexto</a>
+      <a href="#pesquisa">Pesquisa</a>
+      <a href="#persona">Persona</a>
+      <a href="#problema">Problema</a>
+      <a href="#solucao">Solução</a>
+      <a href="#fluxo">Fluxo e jornada</a>
+      <a href="#evolucao">Wireframe ao hi-fi</a>
+      <a href="#design-system">Design system</a>
+      <a href="#telas">Telas finais</a>
+      <a href="#aprendizados">Aprendizados</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section id="contexto">
+    <div class="section-label">01 · Contexto</div>
+    <h2>Confiança e transparência na busca de emprego</h2>
+    <p>Quem procura emprego pelos apps passa meses se candidatando sem saber se alguém viu o currículo, se a vaga ainda existe ou se ela é real. Comecei o projeto explorando transição de carreira, com um questionário online (10 respostas). Um segundo questionário não teve respostas, então mudei o caminho: em vez de depender de entrevistas, fui atrás do que as pessoas já dizem publicamente sobre esses apps.</p>
+    <p><strong>Pergunta do projeto:</strong> como fazer a pessoa candidata confiar na plataforma, antes e depois de se candidatar?</p>
+  </section>
+
+  <section id="pesquisa">
+    <div class="section-label">02 · Pesquisa</div>
+    <h2>50 avaliações nas lojas de apps</h2>
+    <p>Fiz uma netnografia com avaliações da App Store e do Google Play publicadas entre abril e novembro de 2026: 10 relatos de cada app (LinkedIn, Catho, Indeed, Vagas e Infojobs). Depois agrupei os relatos num mapa de afinidade no FigJam.</p>
+
+    <div class="stats">
+      <div class="stat"><b>50</b><span>avaliações analisadas, de 5 apps</span></div>
+      <div class="stat"><b>70%</b><span>deram nota 1 de 5 (35 relatos)</span></div>
+      <div class="stat"><b>8</b><span>grupos no mapa de afinidade</span></div>
+    </div>
+
+    <h3>Mapa de afinidade: relatos por tema</h3>
+    <div class="bars" role="list">
+      <div class="bar hot" role="listitem"><span class="bar-name">Transparência</span><span class="bar-track"><span class="bar-fill" style="width:100%"></span></span><span class="bar-n">14</span></div>
+      <div class="bar" role="listitem"><span class="bar-name">Bugs</span><span class="bar-track"><span class="bar-fill" style="width:50%"></span></span><span class="bar-n">7</span></div>
+      <div class="bar" role="listitem"><span class="bar-name">Cadastro e currículo</span><span class="bar-track"><span class="bar-fill" style="width:42.9%"></span></span><span class="bar-n">6</span></div>
+      <div class="bar" role="listitem"><span class="bar-name">Busca</span><span class="bar-track"><span class="bar-fill" style="width:42.9%"></span></span><span class="bar-n">6</span></div>
+      <div class="bar hot" role="listitem"><span class="bar-name">Golpes e segurança</span><span class="bar-track"><span class="bar-fill" style="width:42.9%"></span></span><span class="bar-n">6</span></div>
+      <div class="bar" role="listitem"><span class="bar-name">Sair do app</span><span class="bar-track"><span class="bar-fill" style="width:35.7%"></span></span><span class="bar-n">5</span></div>
+      <div class="bar" role="listitem"><span class="bar-name">Anúncios</span><span class="bar-track"><span class="bar-fill" style="width:21.4%"></span></span><span class="bar-n">3</span></div>
+      <div class="bar" role="listitem"><span class="bar-name">Outros</span><span class="bar-track"><span class="bar-fill" style="width:21.4%"></span></span><span class="bar-n">3</span></div>
+    </div>
+    <p class="caption">Em destaque, os dois temas priorizados.</p>
+
+    <figure class="board narrow">
+      <a href="img/afinidade-transparencia.png" target="_blank" rel="noopener"><img src="img/afinidade-transparencia.png" alt="Grupo 'Candidatura sem retorno / Transparência' do mapa de afinidade, com post-its de relatos das lojas de apps" loading="lazy" width="1200" height="1344"></a>
+      <figcaption>O maior grupo do mapa de afinidade: candidaturas sem retorno e falta de transparência.</figcaption>
+    </figure>
+
+    <h3>Priorização: frequência × gravidade</h3>
+    <p>Cruzei quantas vezes cada tema aparece com o quanto ele prejudica a pessoa. Duas prioridades ficaram claras: <strong>transparência da candidatura</strong> e <strong>golpes e segurança</strong>. Mantive "Bugs" como grupo, mas tratei como requisito básico, não como foco do conceito.</p>
+    <figure class="board">
+      <a href="img/matriz.png" target="_blank" rel="noopener"><img src="img/matriz.png" alt="Matriz de priorização com os grupos do mapa de afinidade posicionados por frequência e gravidade" loading="lazy" width="2000" height="1278"></a>
+      <figcaption>Matriz de priorização no FigJam.</figcaption>
+    </figure>
+
+    <blockquote>
+      "Por falta de resposta a nota vai ser baixa. Acho uma falta de respeito com quem está se candidatando não ter resposta, positiva ou negativa, se gastamos tempo para preencher todos os dados que precisa."
+      <cite>Avaliação real na loja de apps (Vagas.com, 22/08/2026)</cite>
+    </blockquote>
+  </section>
+
+  <section id="persona">
+    <div class="section-label">03 · Proto-persona</div>
+    <h2>Érika Sanches, 28 anos</h2>
+    <p>Desempregada há 8 meses em São Paulo, usa Infojobs, Vagas e Catho (este pago) e já se candidatou a centenas de vagas sem retorno. Quer participar de entrevistas. É uma proto-persona: uma hipótese montada a partir das avaliações, não validada com usuários.</p>
+    <div class="cards">
+      <div class="card"><span class="tag">Dores</span><p>Não ter retorno sobre a vaga, procurar o RH por fora porque não confia no app, descobrir depois que a vaga era golpe e ter que dar dados a empresas desconhecidas.</p></div>
+      <div class="card"><span class="tag">Necessidades</span><p>Receber um retorno, positivo ou negativo, enviar o currículo só para empresas reais e acessar o app sem muitas etapas.</p></div>
+    </div>
+    <figure class="board narrow">
+      <a href="img/persona.png" target="_blank" rel="noopener"><img src="img/persona.png" alt="Proto-persona Érika Sanches no FigJam, com comportamentos, dores, necessidades e frase" loading="lazy" width="1184" height="1624"></a>
+      <figcaption>Proto-persona no FigJam.</figcaption>
+    </figure>
+  </section>
+
+  <section id="problema">
+    <div class="section-label">04 · Definição</div>
+    <h2>O problema</h2>
+    <div class="problem">
+      <p>"Érika precisa de um retorno sobre suas candidaturas, porque ao longo de meses se candidatou a várias vagas, sem saber que eram falsas, e não teve retorno sobre nenhuma, trazendo desconfiança quanto à plataforma."</p>
+    </div>
+    <div class="cards">
+      <div class="card"><span class="tag">Como poderíamos 1</span><h4>Depois de se candidatar</h4><p>Como poderíamos mostrar à Érika em que fase está cada candidatura (vista, em análise, aprovada, recusada ou encerrada)?</p></div>
+      <div class="card"><span class="tag">Como poderíamos 2</span><h4>Antes de se candidatar</h4><p>Como poderíamos garantir que a Érika veja vagas e contratantes reais antes de enviar o currículo?</p></div>
+    </div>
+  </section>
+
+  <section id="solucao">
+    <div class="section-label">05 · Ideação</div>
+    <h2>Do Crazy 8 ao conceito</h2>
+    <p>Fiz rodadas de Crazy 8 para as duas perguntas e juntei as melhores ideias em um conceito com duas partes que se completam:</p>
+    <div class="cards">
+      <div class="card"><span class="tag">✅ Antes</span><h4>Selo "Vaga verificada"</h4><p>A vaga só recebe o selo quando o CNPJ da empresa e a recrutadora foram verificados e ela tem data de publicação e de expiração. Vagas sem selo aparecem sinalizadas, e "Denunciar" fica sempre à mão.</p></div>
+      <div class="card"><span class="tag">🕒 Depois</span><h4>Linha do tempo da candidatura</h4><p>Currículo enviado, visto pela recrutadora, em análise, entrevista e resultado, com datas. Na etapa de espera, aparece quanto tempo a empresa costuma levar para responder.</p></div>
+    </div>
+    <p>Uma descoberta da pesquisa: o registro em CRA ou CRP não é obrigatório para recrutadores, então a verificação se apoia no CNPJ da empresa e na identidade da recrutadora, não em registro profissional.</p>
+  </section>
+
+  <section id="fluxo">
+    <div class="section-label">06 · Fluxo e jornada</div>
+    <h2>Fluxo do usuário</h2>
+    <p>O fluxo cobre o caminho feliz e os desvios: vaga sem selo (denuncia e volta à busca), vaga encerrada (aviso e vagas parecidas) e candidatura que não avança ou não é aprovada (feedback, vagas parecidas e volta à busca).</p>
+    <figure class="board">
+      <a href="img/fluxo.png" target="_blank" rel="noopener"><img src="img/fluxo.png" alt="Fluxo do usuário: busca, verificação do selo, leitura da vaga, candidatura, análise, entrevista e contratação, com os desvios" loading="lazy" width="1888" height="802"></a>
+      <figcaption>Fluxo da Érika (versão 4, aprovada).</figcaption>
+    </figure>
+
+    <h3>Jornada do usuário (estado atual)</h3>
+    <p>A jornada mostra como é buscar emprego nos apps de hoje, em 6 etapas. O momento crítico é a espera com o status "em análise": a emoção cai de esperançosa para ansiosa e termina em traída. Cada dor tem uma citação real das avaliações e uma oportunidade para o VagaReal.</p>
+    <figure class="board">
+      <a href="img/jornada.png" target="_blank" rel="noopener"><img src="img/jornada.png" alt="Jornada do usuário em 6 etapas com ações, pensamentos, curva de emoções, dores e oportunidades" loading="lazy" width="2400" height="1671"></a>
+      <figcaption>Jornada da Érika, baseada nas avaliações (não em entrevistas).</figcaption>
+    </figure>
+  </section>
+
+  <section id="evolucao">
+    <div class="section-label">07 · Wireframe ao hi-fi</div>
+    <h2>Como as telas evoluíram</h2>
+    <p>Fiz três versões de wireframe. Da v1 para a v3, juntei as informações da vaga num card, levei o selo para o topo, adicionei a recrutadora, as datas e o botão "Candidatar-se" fixo no rodapé, deixei "Denunciar" mais discreto e troquei uma lista de etapas por uma linha do tempo de verdade, com datas e estados (concluída, atual e futura).</p>
+
+    <div class="evo-row">
+      <h3>Wireframe v3</h3>
+      <div class="screens">
+        <figure class="screen"><img src="img/wire-t1.png" alt="Wireframe v3 da lista de vagas" loading="lazy" width="360" height="800"><figcaption>Lista de vagas</figcaption></figure>
+        <figure class="screen"><img src="img/wire-t2.png" alt="Wireframe v3 do detalhe da vaga" loading="lazy" width="360" height="800"><figcaption>Detalhe da vaga</figcaption></figure>
+        <figure class="screen"><img src="img/wire-t3.png" alt="Wireframe v3 de minhas candidaturas" loading="lazy" width="360" height="800"><figcaption>Minhas candidaturas</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="evo-row">
+      <h3>Mid-fi</h3>
+      <p>Com componentes, estilos de texto e tokens em tons de cinza. Mudanças: "Denunciar" entrou no bloco de verificação, o botão fixo ganhou um texto de apoio, a tela de candidaturas ganhou o card "Previsão de resposta" e salário e regime viraram chips.</p>
+      <div class="screens">
+        <figure class="screen"><img src="img/midfi-t1.png" alt="Mid-fi da lista de vagas" loading="lazy" width="360" height="800"><figcaption>Lista de vagas</figcaption></figure>
+        <figure class="screen"><img src="img/midfi-t2.png" alt="Mid-fi do detalhe da vaga" loading="lazy" width="360" height="800"><figcaption>Detalhe da vaga</figcaption></figure>
+        <figure class="screen"><img src="img/midfi-t3.png" alt="Mid-fi de minhas candidaturas" loading="lazy" width="360" height="800"><figcaption>Minhas candidaturas</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="evo-row">
+      <h3>Hi-fi</h3>
+      <div class="screens">
+        <figure class="screen"><img src="img/hifi-t1-lista.png" alt="Hi-fi da lista de vagas com selo de vaga verificada" loading="lazy" width="720" height="1600"><figcaption>Lista de vagas</figcaption></figure>
+        <figure class="screen"><img src="img/hifi-t2-detalhe.png" alt="Hi-fi do detalhe da vaga com bloco 'Por que esta vaga é verificada'" loading="lazy" width="720" height="1600"><figcaption>Detalhe da vaga</figcaption></figure>
+        <figure class="screen"><img src="img/hifi-t3-candidaturas.png" alt="Hi-fi de minhas candidaturas com linha do tempo e previsão de resposta" loading="lazy" width="720" height="1600"><figcaption>Minhas candidaturas</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="design-system">
+    <div class="section-label">08 · Design system</div>
+    <h2>Tokens, cores e tipografia</h2>
+    <p>Criei variáveis no Figma com dois modos: "Mid-fi (cinza)" e "Hi-fi (cores)". Assim o mesmo componente serve para as duas fases. A paleta usa um verde-azulado que passa calma e confiança, e todos os pares de texto e fundo passaram na checagem de contraste <strong>WCAG AA</strong>.</p>
+    <div class="palette">
+      <div class="swatch"><i style="background:#037F73"></i><div><b>Primária</b><span>#037F73</span></div></div>
+      <div class="swatch"><i style="background:#03A696"></i><div><b>Destaque</b><span>#03A696</span></div></div>
+      <div class="swatch"><i style="background:#0D0D0D"></i><div><b>Texto</b><span>#0D0D0D</span></div></div>
+      <div class="swatch"><i style="background:#5F6668"></i><div><b>Texto secundário</b><span>#5F6668</span></div></div>
+      <div class="swatch"><i style="background:#F2F2F2"></i><div><b>Fundo</b><span>#F2F2F2</span></div></div>
+      <div class="swatch"><i style="background:#A4ACAF"></i><div><b>Bordas</b><span>#A4ACAF</span></div></div>
+      <div class="swatch"><i style="background:#0F9143"></i><div><b>Sucesso</b><span>#0F9143 / #06401D</span></div></div>
+      <div class="swatch"><i style="background:#F4AB29"></i><div><b>Atenção</b><span>#F4AB29</span></div></div>
+      <div class="swatch"><i style="background:#A7170C"></i><div><b>Erro</b><span>#A7170C</span></div></div>
+    </div>
+    <p class="caption">O destaque e as bordas nunca são usados como cor de texto. O amarelo de atenção aparece como fundo, com texto escuro.</p>
+    <div class="type-sample" aria-label="Escala tipográfica Inter">
+      <span class="t24">Inter 24 · Título da tela</span>
+      <span class="t18">Inter 18 · Título de seção</span>
+      <span class="t16">Inter 16 · Corpo e título de card</span>
+      <span class="t12">Inter 12 · Legenda</span>
+    </div>
+    <p>Componentes: selo, botão, campo de busca, campo de texto (vazio, preenchido, foco e erro), card de vaga (com e sem selo), item de verificação, etapa da linha do tempo, indicador de etapas, aviso (info, sucesso e erro), menu inferior e 25 ícones.</p>
+  </section>
+
+  <section id="telas">
+    <div class="section-label">09 · Telas finais</div>
+    <h2>Acesso: candidato e empresa</h2>
+    <p>Candidato e empresa entram por telas separadas, não por um botão de alternar. A empresa precisa de e-mail corporativo e CNPJ, o que é a base do selo de verificação.</p>
+    <div class="screens five">
+      <figure class="screen"><img src="img/hifi-l0-perfil.png" alt="Escolha de perfil: candidato ou empresa" loading="lazy" width="720" height="1600"><figcaption>Escolha de perfil</figcaption></figure>
+      <figure class="screen"><img src="img/hifi-l1-login-candidato.png" alt="Login do candidato" loading="lazy" width="720" height="1600"><figcaption>Login candidato</figcaption></figure>
+      <figure class="screen"><img src="img/hifi-l2-login-empresa.png" alt="Login da empresa com e-mail corporativo e aviso de CNPJ" loading="lazy" width="720" height="1600"><figcaption>Login empresa</figcaption></figure>
+      <figure class="screen"><img src="img/hifi-l2b-erro-email.png" alt="Erro ao usar e-mail pessoal no login da empresa" loading="lazy" width="720" height="1600"><figcaption>Erro: e-mail pessoal</figcaption></figure>
+      <figure class="screen"><img src="img/hifi-l3-recuperar.png" alt="Recuperar senha" loading="lazy" width="720" height="1600"><figcaption>Recuperar senha</figcaption></figure>
+    </div>
+
+    <h3>Currículo em 3 etapas</h3>
+    <p>Cadastro cansativo foi uma dor frequente, então o currículo pode ser importado de um PDF ou do LinkedIn, e o preenchimento é dividido em etapas curtas, com revisão no final.</p>
+    <div class="screens four">
+      <figure class="screen"><img src="img/hifi-c1-importar.png" alt="Importar currículo de PDF, LinkedIn ou começar do zero" loading="lazy" width="720" height="1600"><figcaption>Importar</figcaption></figure>
+      <figure class="screen"><img src="img/hifi-c2-dados.png" alt="Etapa 1: dados pessoais" loading="lazy" width="720" height="1600"><figcaption>1. Dados</figcaption></figure>
+      <figure class="screen"><img src="img/hifi-c3-experiencia.png" alt="Etapa 2: experiência, formação e cursos" loading="lazy" width="720" height="1600"><figcaption>2. Experiência</figcaption></figure>
+      <figure class="screen"><img src="img/hifi-c4-revisao.png" alt="Etapa 3: revisão do currículo" loading="lazy" width="720" height="1600"><figcaption>3. Revisão</figcaption></figure>
+    </div>
+
+    <h3>Buscar, se candidatar e acompanhar</h3>
+    <div class="screens five">
+      <figure class="screen"><img src="img/hifi-t1-lista.png" alt="Lista de vagas com selo" loading="lazy" width="720" height="1600"><figcaption>Lista de vagas</figcaption></figure>
+      <figure class="screen"><img src="img/hifi-t2-detalhe.png" alt="Detalhe da vaga verificada" loading="lazy" width="720" height="1600"><figcaption>Detalhe da vaga</figcaption></figure>
+      <figure class="screen"><img src="img/hifi-o1-denuncia.png" alt="Confirmação de denúncia enviada" loading="lazy" width="720" height="1600"><figcaption>Denúncia enviada</figcaption></figure>
+      <figure class="screen"><img src="img/hifi-t4-enviada.png" alt="Candidatura enviada, com a próxima etapa e a previsão de resposta" loading="lazy" width="720" height="1600"><figcaption>Candidatura enviada</figcaption></figure>
+      <figure class="screen"><img src="img/hifi-t3-candidaturas.png" alt="Minhas candidaturas com linha do tempo" loading="lazy" width="720" height="1600"><figcaption>Minhas candidaturas</figcaption></figure>
+    </div>
+
+    <div class="proto">
+      <div>
+        <h3 style="margin:0 0 6px">Protótipo navegável</h3>
+        <p>35 interações em 3 fluxos: jornada completa, buscar vaga e se candidatar, e login da empresa com erro.</p>
+      </div>
+      <a class="btn btn-primary" href="https://www.figma.com/proto/gYDQTcBp2VD2H4bOFOrP43/VagaRealWireframe?node-id=27-499&amp;page-id=17%3A481&amp;starting-point-node-id=27%3A499&amp;scaling=scale-down" target="_blank" rel="noopener">Abrir no Figma</a>
+    </div>
+  </section>
+
+  <section id="aprendizados">
+    <div class="section-label">10 · Aprendizados</div>
+    <h2>O que aprendi e próximos passos</h2>
+    <ul>
+      <li><strong>Dá para pesquisar sem entrevistas, com limites.</strong> As avaliações das lojas mostraram dores reais e frequentes, mas são de quem já estava insatisfeito. Por isso deixo claro que a persona e a jornada são hipóteses.</li>
+      <li><strong>Prioridade economiza tempo.</strong> A matriz de frequência × gravidade me ajudou a escolher dois problemas e deixar o resto como requisito básico.</li>
+      <li><strong>Tokens com modos</strong> me deixaram passar do mid-fi para o hi-fi sem refazer componentes, e checar contraste desde o começo evitou retrabalho.</li>
+    </ul>
+    <h3>Próximos passos</h3>
+    <ol class="steps">
+      <li>Fazer um teste de usabilidade com 5 pessoas que procuram emprego, focado no selo e na linha do tempo.</li>
+      <li>Entender, com recrutadores, se é viável informar o tempo médio de resposta e cada mudança de etapa.</li>
+      <li>Desenhar o lado da empresa: verificação do CNPJ e atualização das etapas da candidatura.</li>
+    </ol>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Yara Fabricia · Projeto conceitual de estudo</span>
+    <span><a href="https://portfolioyarauxuidesign.vercel.app">Voltar ao portfólio</a> · <a href="mailto:yarafabricia.ux@gmail.com">yarafabricia.ux@gmail.com</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
